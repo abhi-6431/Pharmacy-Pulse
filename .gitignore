@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs & local files
+*.log
+.DS_Store
+.env
+.env.local
+pharmacy-pulse-portable.zip

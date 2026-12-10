@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #F7FAF9;
+    color: #263238;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+  }
+
+  .glass-dark {
+    background: rgba(16, 28, 44, 0.85);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .gradient-mesh {
+    background:
+      radial-gradient(at 0% 0%, rgba(18, 184, 134, 0.18) 0px, transparent 52%),
+      radial-gradient(at 100% 10%, rgba(8, 127, 91, 0.14) 0px, transparent 48%),
+      radial-gradient(at 60% 100%, rgba(211, 249, 231, 0.85) 0px, transparent 55%),
+      linear-gradient(135deg, #F7FAF9 0%, #ECFDF5 50%, #F0FDF9 100%);
+    background-size: 140% 140%;
+    animation: gradientShift 14s ease infinite;
+  }
+
+  .card-tint-emerald {
+    background: linear-gradient(145deg, #FFFFFF 0%, #ECFDF5 100%);
+  }
+
+  .card-tint-teal {
+    background: linear-gradient(145deg, #FFFFFF 0%, #F0FDFA 100%);
+  }
+
+  .card-tint-sky {
+    background: linear-gradient(145deg, #FFFFFF 0%, #F0F9FF 100%);
+  }
+
+  .card-tint-amber {
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBEB 100%);
+  }
+
+  .card-tint-rose {
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFF1F2 100%);
+  }
+}
+
+@keyframes gradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
